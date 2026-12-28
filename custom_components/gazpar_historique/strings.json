@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gazpar history",
+        "description": "Keeps the daily readings already downloaded by the Gazpar integration, and works out their cost. The price can be changed later.",
+        "data": {
+          "auto": "Follow the official gas price",
+          "category": "Your use of gas",
+          "discount": "Discount per kWh, excluding VAT"
+        },
+        "data_description": {
+          "category": "Used to pick the right official price",
+          "discount": "0 if your contract has none, or if you do not know"
+        }
+      }
+    },
+    "abort": {
+      "gazpar_missing": "Add the Gazpar integration first: it is the one that signs in to GRDF.",
+      "single_instance_allowed": "Already added"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Gas price",
+        "data": {
+          "auto": "Follow the official gas price",
+          "category": "Your use of gas",
+          "discount": "Discount per kWh, excluding VAT"
+        },
+        "data_description": {
+          "category": "Used to pick the right official price",
+          "discount": "0 if your contract has none, or if you do not know"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The official prices are not available, try again later"
+    },
+    "abort": {
+      "not_loaded": "The integration is not running"
+    }
+  },
+  "selector": {
+    "category": {
+      "options": {
+        "cooking": "Cooking or hot water",
+        "heating": "Heating"
+      }
+    }
+  }
+}

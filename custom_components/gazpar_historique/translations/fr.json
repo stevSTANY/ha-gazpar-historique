@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gazpar historique",
+        "description": "Garde les relevés quotidiens déjà téléchargés par l'intégration Gazpar, et calcule leur coût. Le prix pourra être changé plus tard.",
+        "data": {
+          "auto": "Suivre le prix officiel du gaz",
+          "category": "Ton utilisation du gaz",
+          "discount": "Remise par kWh, hors taxes"
+        },
+        "data_description": {
+          "category": "Sert à prendre le bon prix officiel",
+          "discount": "0 si ton contrat n'en a pas, ou si tu ne sais pas"
+        }
+      }
+    },
+    "abort": {
+      "gazpar_missing": "Ajoute d'abord l'intégration Gazpar : c'est elle qui se connecte à GRDF.",
+      "single_instance_allowed": "Déjà ajoutée"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Prix du gaz",
+        "data": {
+          "auto": "Suivre le prix officiel du gaz",
+          "category": "Ton utilisation du gaz",
+          "discount": "Remise par kWh, hors taxes"
+        },
+        "data_description": {
+          "category": "Sert à prendre le bon prix officiel",
+          "discount": "0 si ton contrat n'en a pas, ou si tu ne sais pas"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Les prix officiels ne sont pas disponibles, réessaie plus tard"
+    },
+    "abort": {
+      "not_loaded": "L'intégration n'est pas démarrée"
+    }
+  },
+  "selector": {
+    "category": {
+      "options": {
+        "cooking": "Cuisson ou eau chaude",
+        "heating": "Chauffage"
+      }
+    }
+  }
+}

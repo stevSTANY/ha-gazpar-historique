@@ -1,0 +1,19 @@
+{
+  "domain": "gazpar_historique",
+  "name": "Gazpar historique",
+  "after_dependencies": [
+    "gazpar",
+    "recorder"
+  ],
+  "codeowners": [
+    "@stevSTANY"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/stevSTANY/ha-gazpar-historique",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/stevSTANY/ha-gazpar-historique/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.5.0"
+}
