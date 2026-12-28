@@ -19,7 +19,7 @@ GRDF publie les relevés avec un ou plusieurs jours de retard : ce n'est pas du 
 ## Installation
 
 1. Installe d'abord l'intégration [Gazpar](https://github.com/ssenart/home-assistant-gazpar) et ajoute-la. C'est sur **sa** page de configuration que tu mets ton compte GRDF et ton numéro de PCE.
-2. Copie le dossier `custom_components/gazpar_historique` dans le dossier `custom_components` de ta configuration Home Assistant, puis redémarre.
+2. Dans le Marketplace (anciennement HACS), menu ⋮ → **Dépôts personnalisés**, colle `https://github.com/stevSTANY/ha-gazpar-historique`, type **Intégration**, télécharge **Gazpar historique**, puis redémarre. Ou copie à la main le dossier `custom_components/gazpar_historique` dans celui de ta configuration.
 3. Va dans **Paramètres → Appareils et services → Ajouter une intégration**, cherche **Gazpar historique**.
 
 Il faut Home Assistant 2026.3 ou plus récent.
