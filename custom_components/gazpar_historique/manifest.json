@@ -5,6 +5,7 @@
     "gazpar",
     "recorder"
   ],
+  "categories": ["energy.meters_monitoring"],
   "codeowners": [
     "@stevSTANY"
   ],
@@ -15,5 +16,5 @@
   "issue_tracker": "https://github.com/stevSTANY/ha-gazpar-historique/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.5.0"
+  "version": "1.5.1"
 }
