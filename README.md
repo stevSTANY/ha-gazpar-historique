@@ -1,5 +1,7 @@
 # Gazpar historique pour Home Assistant
 
+**[English version](README.en.md)**
+
 <img src="custom_components/gazpar_historique/brand/icon.png" width="96" alt="">
 
 Complète l'intégration [Gazpar](https://github.com/ssenart/home-assistant-gazpar) : garde tout l'historique du compteur de gaz, le range dans les statistiques et calcule le coût.
